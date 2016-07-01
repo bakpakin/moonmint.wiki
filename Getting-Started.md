@@ -1,6 +1,6 @@
 # Install
 
-To get on your way to moonmint app, first install via luarocks. To install moonmint's dependencies, a version of openSSL and CMake should be present on your system. in Luarocks cannot find your openSSL library on install, provide it with `OPENSSL_LIBDIR=path/to/openssl`. This may happen on OSX. 
+To get on your way to moonmint app, first install via Luarocks. To install moonmint's dependencies, a version of openSSL and CMake should be present on your system. If Luarocks cannot find your openSSL library during install, provide it with `OPENSSL_LIBDIR=path/to/openssl`. This may happen on OSX. 
 
 A normal install (sudo as needed):
 ```sh
