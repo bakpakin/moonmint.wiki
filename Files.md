@@ -1,7 +1,7 @@
 
 moonmint provides an abstraction around the libuv filesystem that is non blocking. It is based
 on Tim Caswell's [coro-fs](https://github.com/luvit/lit/blob/master/deps/coro-fs.lua), although it has been modified to work synchronously outside of the
-libuv event loop and coroutines. Essentially, you can always use simple syntax to read and write
+libuv event loop and coroutines when necesarry. Essentially, you can always use simple syntax to read and write
 to the filesystem, but get awesome asynchronous behavior when you need it.
 
 ```lua
@@ -10,7 +10,7 @@ local app = moonmint()
 local fs = moonmint.fs
 
 -- Outside of libuv event loop - synchronous
-local indexHtml = fs.readFile('myIndex.html')
+local indexHtml = fs.sync.readFile('myIndex.html')
 
 app:get('/', function (req, res)
 	res:send(indexHtml)
