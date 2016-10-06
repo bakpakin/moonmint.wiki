@@ -63,7 +63,7 @@ at the beginning of the insert. To trim from the end, add a '-' symbol to the en
 
     {% if content.user ~= 'Joe' then %}
         {# Whitespace is trimmed form both before and after 'inner' #}
-        {{inner}}
+        {-{inner}-}
     {% end %}
 
     <div class="myfooter">
